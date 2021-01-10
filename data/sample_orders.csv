@@ -1,0 +1,7 @@
+order_id,customer_id,order_ts,region,product_category,quantity,unit_price,order_status
+O-1001,C-201,2025-01-03T09:15:00Z,West,Electronics,1,899.99,shipped
+O-1002,C-202,2025-01-03T10:30:00Z,East,Books,2,24.50,paid
+O-1003,C-203,2025-01-04T14:05:00Z,Central,Home,1,129.00,shipped
+O-1004,C-201,2025-01-05T08:45:00Z,West,Books,3,18.75,cancelled
+O-1005,C-204,2025-01-05T16:20:00Z,South,Electronics,2,249.99,paid
+O-1006,C-205,2025-01-06T11:00:00Z,East,Home,1,79.95,refunded
