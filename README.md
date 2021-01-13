@@ -88,7 +88,7 @@ procedure or refresh the mart. Review the batch ID printed by the loader, then
 run `CALL portfolio.sp_check_batch_quality('<batch-id>');` and
 `CALL portfolio.sp_merge_orders('<batch-id>');` in PostgreSQL. Review the
 results in `portfolio.quality_results` and `portfolio.batch_audit`, then run
-`CALL portfolio.sp_refresh_daily_sales('2025-01-01', '2025-01-31');` with the
+`CALL portfolio.sp_refresh_daily_sales('2021-01-01', '2021-01-31');` with the
 date range you want to rebuild. Use `sql/03_demo.sql` for a self-contained
 SQL-only example.
 
@@ -120,8 +120,7 @@ interfaces, and lightweight automated tests.
 ## Retrospective roadmap
 
 This is a present-day summary of what is implemented and what could be built
-next—not a backdated work history. The repository and commit history retain
-their actual dates.
+next.
 
 | Phase | Status | Scope |
 | --- | --- | --- |

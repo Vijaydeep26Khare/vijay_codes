@@ -17,7 +17,7 @@ STATUSES = ("paid", "shipped", "cancelled", "refunded")
 
 
 def generate_orders(rows: int):
-    start = datetime(2025, 1, 1, tzinfo=timezone.utc)
+    start = datetime(2021, 1, 1, tzinfo=timezone.utc)
     for index in range(rows):
         yield {
             "order_id": f"O-{index + 1:05d}",
